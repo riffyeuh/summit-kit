@@ -1,0 +1,27 @@
+{
+	"name": "SummitKit",
+	"tree": {
+		"$className": "DataModel",
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"SummitKit": {
+				"$path": "src/ServerScriptService/SummitKit"
+			}
+		},
+		"StarterGui": {
+			"$className": "StarterGui",
+			"SummitKitGUI": {
+				"$path": "src/StarterGui/SummitKitGUI"
+			}
+		},
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage"
+		},
+		"Workspace": {
+			"$className": "Workspace",
+			"$properties": {
+				"FilteringEnabled": true
+			}
+		}
+	}
+}
